@@ -7,7 +7,8 @@ Hashami Shogi is a Japanese chess game. The dimensions of the board are 9 by 9. 
 
 ### What features will be exposed to the end user, what problem will be solved for the user
 The end user will have an android application of the Hashami Shogi game. There will be a start screen in which the user can choose to play against another person or against a CPU (easy or difficult). After choosing the game will be started and the user can play the scores will be displayed and after a game is won or lost the user can play again or quit the game.
-Preliminary sketch of what the application will look like
+
+### Preliminary sketch of what the application will look like
  
 ### What data sets and data sources will you need, how you will get the data into the right form for your app
 The data needed is a 9 by 9 board, 18 stones in two different colors, namely black and white. The sandwiched stones need to be memorized and displayed on the screen while playing the game. 
