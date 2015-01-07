@@ -25,3 +25,32 @@ A potential problem may be with the CPU, it will be a challenge to create an unb
 ### A short review of similar applications or visualizations in terms of features and possibly technical aspects
 I could not find apps of hashami shogi in the Google Playstore and ios Appstore, however there are a lot of webapplications for hashami shogi. Some features that occur are that the possible moves of the user are displayed when a stone is clicked, and a reset button when playing against a CPU. It is assumed that the reset button is essential also in the native app. A nice feature for the native app could be a “remise” button in the two player version. 
 
+## List of Classes
+
+### MenuActivity
+This is the launch activity. In this activity the user can enter his/her name and can choose to play against a CPU or another person. The CPU is optional and the two-player function belongs to the minimum viable product.
+
+### GameActivity
+This is the activity where the game is played. In this activity the board and the stones are displayed. The user can move a stone to another place on the board according to the constraints. Also the names of the two players are displayed and will light up if it is the player's turn. The number of conquered stones will also be displayed. 
+
+### WinActivity
+The first player that conqueres five stones of the opponent will be the winner. If this is the case the winActivity will be started. The winner's name will be displayed and the option to do a rematch or go back to the menu will appear. 
+
+### Board
+This is a Java Class that stores all the information of the board. For example, how many stones there are left on the board, the positions of the stones on the board and all the constraints of the game are also specified in this class. Some functions in this class are:
+```java
+public void numberOfStones{
+     returns the number of stones
+}
+
+public void moveStone{
+    moves the stones from one position to another if and only if it satisfies the constraints
+}
+```
+
+## Advanced Sketches
+
+
+## List of APIs
+Bitmap API
+Bluetooth API
