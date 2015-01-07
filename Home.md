@@ -57,7 +57,8 @@ public void numberOfStones{
 }
 
 public void moveStone{
-    //moves the stones from one position to another if it satisfies the constraints
+    //moves the stones from one position to another if 
+    //it satisfies the constraints
 }
 ```
 
