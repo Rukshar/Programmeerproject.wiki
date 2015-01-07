@@ -34,6 +34,7 @@ public void moveStone{
 ```
 
 ## Advanced Sketches
+![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/GameActivity.png "GameActivity")
 
 
 ## List of APIs
