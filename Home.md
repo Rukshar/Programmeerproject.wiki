@@ -41,10 +41,15 @@ public void moveStone{
 
 ## Advanced Sketches
 ![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/MenuActivity.png "MenuActivity")
+
 This is the MenuActivity, after choosing CPU or two Player the GameActivity will be started.
+
 ![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/GameActivity.png "GameActivity")
+
 This is the GameActivity, after winning, the WinActivity will be started
+
 ![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/WinActivity.png "WinActivity")
+
 This is the WinActivity, after winning the player can choose to do a rematch or go back to the menu.
 
 ## List of APIs
