@@ -21,21 +21,43 @@ The application should be programmed efficiently in order for the application to
 ### MenuActivity
 This is the launch activity. In this activity the user can enter his/her name and can choose to play against a CPU or another person. The CPU is optional and the two-player function belongs to the minimum viable product.
 
+```java
+public void cpu{
+   //starts gameactivity with cpu as opponent
+}
+
+public void twoplayer{
+   //starts gameactivity with bluetooth connection 
+   //with another player as opponent
+}
+```
+
 ### GameActivity
-This is the activity where the game is played. In this activity the board and the stones are displayed. The user can move a stone to another place on the board according to the constraints. Also the names of the two players are displayed and will light up if it is the player's turn. The number of conquered stones will also be displayed. 
+This is the activity where the game is played. In this activity the board and the stones are displayed. The user can move a stone to another place on the board according to the constraints. Also the names of the two players are displayed and will light up if it is the player's turn. The number of conquered stones will also be displayed.
 
 ### WinActivity
-The first player that conqueres five stones of the opponent will be the winner. If this is the case the winActivity will be started. The winner's name will be displayed and the option to do a rematch or go back to the menu will appear. 
+The first player that conqueres five stones of the opponent will be the winner. If this is the case the winActivity will be started. The winner's name will be displayed and the option to do a rematch or go back to the menu will appear.
+
+```java
+public void menu{
+    //takes user back to menu
+}
+
+public void rematch{
+    //takes user back to game
+}
+``` 
 
 ### Board
 This is a Java Class that stores all the information of the board. For example, how many stones there are left on the board, the positions of the stones on the board and all the constraints of the game are also specified in this class. Some functions in this class are:
+
 ```java
 public void numberOfStones{
-     returns the number of stones
+    //returns the number of stones
 }
 
 public void moveStone{
-    moves the stones from one position to another if and only if it satisfies the constraints
+    //moves the stones from one position to another if it satisfies the constraints
 }
 ```
 
