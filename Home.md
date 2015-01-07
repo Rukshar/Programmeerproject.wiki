@@ -34,8 +34,9 @@ public void moveStone{
 ```
 
 ## Advanced Sketches
+![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/MenuActivity.png "MenuActivity")
 ![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/GameActivity.png "GameActivity")
-
+![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/WinActivity.png "WinActivity")
 
 ## List of APIs
 Bitmap API and Bluetooth API
