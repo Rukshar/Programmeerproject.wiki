@@ -1,6 +1,6 @@
 Welcome to the Programmeerproject wiki!
 
-## Design Document Hashami Shogi
+## Design Document Hasami Shogi
 
 ### Paragraph summary
 Hashami Shogi is a Japanese chess game. The dimensions of the board are 9 by 9. Each player has 9 “stones” that can be moved horizontally or vertically. The amount of steps does not matter. The goal is to conquer five stones of the opponent. Stones can be conquered by sandwiching the opponents stones. This means that the opponents stone(s) must be in between your stones. 
