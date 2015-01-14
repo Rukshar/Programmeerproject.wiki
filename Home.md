@@ -14,7 +14,7 @@ The app could be divided in activities, thus the screens that the user will see,
 The application should be programmed efficiently in order for the application to work fast. An API for Bitmaps will be needed, since the stones and board need to be created. Also a Bluetooth API will be needed to realize the two player function.
 
 ### Preliminary sketch of what the application will look like
-![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/preliminary_sketch.png "Preliminary sketch")
+![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/doc/preliminary_sketch.png "Preliminary sketch")
  
 ## List of Classes
 
@@ -63,15 +63,15 @@ public void moveStone{
 ```
 
 ## Advanced Sketches
-![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/MenuActivity.png "MenuActivity")
+![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/doc/MenuActivity.png "MenuActivity")
 
 This is the MenuActivity, after choosing CPU or two Player the GameActivity will be started.
 
-![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/GameActivity.png "GameActivity")
+![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/doc/GameActivity.png "GameActivity")
 
 This is the GameActivity, after winning, the WinActivity will be started
 
-![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/WinActivity.png "WinActivity")
+![alt text](https://github.com/Rukshar/Programmeerproject/blob/master/doc/WinActivity.png "WinActivity")
 
 This is the WinActivity, after winning the player can choose to do a rematch or go back to the menu.
 
