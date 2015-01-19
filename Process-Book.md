@@ -36,7 +36,7 @@ Move stones function added
 ### Sunday 18-01
 * Visible TogglePlayer added
 
-### Tuesday 19-01
+### Monday 19-01
 * Score Added
 * Bluetooth connection succesful
 * TODO -> Send data with bluetooth
