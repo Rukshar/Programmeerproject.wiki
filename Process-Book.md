@@ -33,7 +33,7 @@ getters functions
 * Board class
 Move stones function added
 
-### Tuesday 18-01
+### Sunday 18-01
 * Visible TogglePlayer added
 
 ### Tuesday 19-01
