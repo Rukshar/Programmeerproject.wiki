@@ -38,5 +38,5 @@ Move stones function added
 
 ### Tuesday 19-01
 * Score Added
-* Bluetooth connection succesfull
+* Bluetooth connection succesful
 * TODO -> Send data with bluetooth
