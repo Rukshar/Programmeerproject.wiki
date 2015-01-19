@@ -33,5 +33,10 @@ getters functions
 * Board class
 Move stones function added
 
-### Tuesday 19-01
+### Tuesday 18-01
 * Visible TogglePlayer added
+
+### Tuesday 19-01
+* Score Added
+* Bluetooth connection succesfull
+* TODO -> Send data with bluetooth
