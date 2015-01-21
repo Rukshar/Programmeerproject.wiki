@@ -4,15 +4,13 @@
 
 ###names: 4
 
-All names in the document are consistent and readable and according to Java convention.
-
 ###headers: 1
 
 I don't have headers
 
 ###comments: 3
 
-Soms geen comments
+Sometimes no comments
 
 ##Presentation
 
