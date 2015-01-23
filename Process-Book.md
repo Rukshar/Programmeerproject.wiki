@@ -41,6 +41,6 @@ Move stones function added
 * Bluetooth connection succesful
 * TODO -> Send data with bluetooth
 
-### Thursday 23-01
+### Thursday 22-01
 * Build CPU
 * Build Win
