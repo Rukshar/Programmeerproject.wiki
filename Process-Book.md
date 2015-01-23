@@ -40,3 +40,7 @@ Move stones function added
 * Score Added
 * Bluetooth connection succesful
 * TODO -> Send data with bluetooth
+
+### Thursday 23-01
+* Build CPU
+* Build Win
