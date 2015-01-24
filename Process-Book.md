@@ -44,3 +44,6 @@ Move stones function added
 ### Thursday 22-01
 * Build CPU
 * Build Win
+
+### Friday 23-01
+* Build CPU minimax
