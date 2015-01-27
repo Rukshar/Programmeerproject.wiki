@@ -52,3 +52,6 @@ Move stones function added
 * Winscreen with menu button and play again button
 * CPU level easy and hard added (not yet in UserInterface implemented)
 * Minimax cpu in thread because it was working slow
+
+### Tuesday 27-01
+* Choose level of CPU
