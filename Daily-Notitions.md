@@ -55,3 +55,7 @@ Move stones function added
 
 ### Tuesday 27-01
 * Choose level of CPU
+
+### Wednesday 28-01
+* Code refactored
+* Cleaned up Github
