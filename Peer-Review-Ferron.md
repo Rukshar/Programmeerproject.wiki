@@ -1,5 +1,3 @@
-# Review by Ferron
-
 ##Documentation
 
 ###names: 4
