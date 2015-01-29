@@ -59,3 +59,7 @@ Move stones function added
 ### Wednesday 28-01
 * Code refactored
 * Cleaned up Github
+
+### Thursday 29-01
+* More code refactoring
+* onbackpress implemented
