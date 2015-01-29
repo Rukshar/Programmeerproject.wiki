@@ -1,5 +1,3 @@
-# Review by Riaan Zoetmulder
-
 ##Documentation
 
 ###names: 4
