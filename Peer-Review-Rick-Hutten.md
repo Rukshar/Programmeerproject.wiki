@@ -1,5 +1,3 @@
-# Review by Rick Hutten
-
 ##Documentation
 
 ###names: 4
